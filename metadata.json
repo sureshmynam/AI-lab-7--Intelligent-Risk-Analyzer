@@ -1,0 +1,6 @@
+{
+  "name": "BayesCare – Intelligent Risk Analyzer",
+  "description": "Bayesian Network probabilistic inference platform for Educational Health Risk Analysis and Industry 4.0 Machine Failure Prediction with interactive DAGs, CPT inspection, and What-If scenario analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
